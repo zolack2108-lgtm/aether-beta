@@ -1,11 +1,11 @@
 AETHER-PAQUETS 1
-version	bêta du 09/12	2026-12-09 19:01
+version	bêta du 09/12	2026-12-09 19:15
 exe	Aether.exe
 note	Des rayons de lune glissent sur le royaume la nuit
 note	La lune retrouve son visage d'avant, avec son halo
 note	Les compétences se maîtrisent deux fois plus vite
 note	Ton compte se connecte dans le lanceur : plus rien à taper dans le casque
-lanceur	3	16fc6824c569b82fee073b5c3a5e218520b87eff615cb2bb56ecf7b7fdf0e38e	21223424	AetherLanceur.exe
+lanceur	4	1f682406795a28c5647b3005b95262d4749b8536cb821a80b1d73d4a392cfe15	21357568	AetherLanceur.exe
 paquet	p000.bin	99363872
 paquet	p001.bin	96699248
 paquet	p002.bin	98364256
