@@ -1,5 +1,5 @@
 AETHER-PAQUETS 1
-version	bêta du 20/12	2026-12-20 20:14
+version	bêta du 20/12	2026-12-20 20:25
 exe	Aether.exe
 note	Personnages : un cel shading léger sur tous les PNJ, joueurs et mannequins — ombres plus nettes, petit reflet sur les bords et fin contour couleur d'encre (de près seulement).
 note	Monstres et armes : le même cel shading, un peu plus doux, couleurs d'origine gardées.
@@ -455,7 +455,7 @@ histo	2026-12-20 20:14	Personnages, Monstres et armes, Dash	Dragonnet : il ne pa
 histo	2026-12-20 20:14	Personnages, Monstres et armes, Dash	Ferme : le blé ne flotte plus dans le ciel.
 histo	2026-12-20 20:14	Personnages, Monstres et armes, Dash	Son : 64 sons à la fois au lieu de 32 (la musique ne se coupe plus dans les endroits très animés) ; si la sortie audio du casque change, le son revient tout seul.
 histo	2026-12-20 20:14	Personnages, Monstres et armes, Dash	Barbe : nouveau style « bouc large » (moustache fine, petite mouche, bouc sur le bas du menton), détecté par le scan de l'appli.
-lanceur	7	0e2c8eacf3f7968898efc5464a5eb480011d12c66f28118651bc898bbbffb719	21382144	AetherLanceur.exe
+lanceur	7	bb47c84a929f1c8b1e9b4786d6c501e6db9c7db458f02a6ecc3c8f63f8251fb8	21383168	AetherLanceur.exe
 paquet	p000.bin	99363872
 paquet	p001.bin	96699248
 paquet	p002.bin	98364256
