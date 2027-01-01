@@ -1,5 +1,5 @@
 AETHER-PAQUETS 1
-version	bêta du 01/01	2027-01-01 08:12
+version	bêta du 01/01	2027-01-01 13:02
 exe	Aether.exe
 note	LE GARDIEN D'OBSIDIENNE a dix attaques nouvelles, cinq à la hache et cinq à l'épée. Il arrache le sol, fait tourner des chaînes, saute sous la voûte et retombe sur toi. Chacune a sa parade : regarde bien. Certaines, bien répondues, le mettent à genoux.
 note	LA TOUR DU PREMIER ÉTAGE : tous ses monstres ont de nouvelles attaques, aux cinq étages. Sentinelles, gargouilles, veilleurs, hommes-lézards, golems de forge, goules et archers : dix-neuf coups de plus.
@@ -912,7 +912,7 @@ histo	2027-01-01 08:06	LA TOUR DU PREMIER ÉTAGE, LA TOUR	LA QUÊTE DES CRISTAUX
 histo	2027-01-01 08:06	LA TOUR DU PREMIER ÉTAGE, LA TOUR	LA TOUR : après la salle du Gardien, le portail du Parvis te ramène dehors.
 histo	2027-01-01 08:06	LA TOUR DU PREMIER ÉTAGE, LA TOUR	Tu peux toucher les cheveux des autres joueurs quand ils sont tout près : ils bougent sous ta main.
 histo	2027-01-01 08:06	LA TOUR DU PREMIER ÉTAGE, LA TOUR	L'échelle des maisons en chantier est bien posée contre l'échafaudage.
-lanceur	16	a7b9ac57e3ab3aa0d179cb56e827889294aa46150b1c8b1344692234cc49f3d8	21473792	AetherLanceur.exe
+lanceur	17	cb86f70886b6fd709cb926609b8589ccf24402e28ec0718fee560716788c0b1f	21475328	AetherLanceur.exe
 paquet	p000.bin	99363872
 paquet	p001.bin	96699248
 paquet	p002.bin	98364256
