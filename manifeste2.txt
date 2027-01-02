@@ -1,5 +1,5 @@
 AETHER-PAQUETS 1
-version	bêta du 02/01	2027-01-02 03:11
+version	bêta du 02/01	2027-01-02 14:02
 exe	Aether.exe
 note	AETHER PARLE ESPAGNOL : choisis ta langue au menu, ou dans Paramètres › Langue. Les habitants te répondent dans la tienne.
 note	ENTRE JOUEURS, les coups font cinq fois moins mal, et un seul coup ne prend jamais plus de 15 % de ta vie : un combat se joue, il ne se finit plus d'un geste.
@@ -990,7 +990,7 @@ histo	2027-01-02 03:11	AETHER PARLE ESPAGNOL, ALPHA TESTEUR, LE LANCEUR teste to
 histo	2027-01-02 03:11	AETHER PARLE ESPAGNOL, ALPHA TESTEUR, LE LANCEUR teste ton PC	LE PALAIS NOIR te laisse devant sa porte quand tu en sors, plus dans ses murs.
 histo	2027-01-02 03:11	AETHER PARLE ESPAGNOL, ALPHA TESTEUR, LE LANCEUR teste ton PC	L'ÉTAL DE LA FÊTE est au marché de la Cité, à la même place pour tout le monde. Au feu de cuisine, il n'y a plus deux tableaux l'un dans l'autre.
 histo	2027-01-02 03:11	AETHER PARLE ESPAGNOL, ALPHA TESTEUR, LE LANCEUR teste ton PC	LES HÉRITAGES restent à l'héritier : ce que laisse un conjoint mort s'utilise, se vend ou se jette, mais ne se redonne pas.
-lanceur	18	ee3b3b5bdab2e1228e8494b434daa5748f75ec1fca506f6d455aa290b42f4605	21780992	AetherLanceur.exe
+lanceur	19	3b14d48f408c6cfa60d951b8aaa715c3aa732b9b0d45daccd4814a677aba95bf	21786624	AetherLanceur.exe
 paquet	q000.bin	98898432
 paquet	q001.bin	98565840
 paquet	q002.bin	99090784
@@ -9950,4 +9950,4 @@ fichier	LISEZMOI.txt	17243	b5c1b6c7fcefc9f54338ada6b4c55604a92410710a8ac5536ef2d
 fichier	UnityCrashHandler64.exe	1112768	5d7d01c23894070926a6e9a7f4b8ee1bd15716181635a86edcfc93a35133ce7e	8528 8529
 fichier	UnityPlayer.dll	30895296	7b5f229336ac4326990d06e8213b7b9abfd12949a9847594c9c177d0ebece1ac	8530 8531 8532 8533 8534 8535 8536 8537 8538 8539 8540 8541 8542 8543 8544 8545 8546 8547 8548 8549 8550 8551 8552
 fichier	baselib.dll	417984	48f3ad176a38d18e7d4868cc62c3051dc779f940721e77f176278ce27a8a9ac9	8553 8554
-#signature N4q2aOEBx0EYYPKvJBSNgSS3lwSCVzTMQx+DcsPsOeOZEzCSe5ky4Ir/tCMHgAs48Qy+NNiQsIoVXpvRbcQ+24FSruqvwYjS/qS9pDfm21iL9UhC1L3BdKlC4wHFSbwg5qXJOr0KG9s/dHRJndmUgTNoHQ8x0TPXyFjPD66A4pHx9X46qNhOvaWAD8mbKYR6OPzO2dVDHvjMuD9YOJ8rPv5dtaktCg9EmWs63vQ//wHPYxSCrNOpbabsLqhyy93NEQHlFkqugYNmsryOnfFpBCn/YdKzPCM5I+MoFurWLgDl5Mm26JQGOKedu8A3joQfrB1uD3D+7W8c86s9AzlQBQ==
+#signature aBtq/zhF168Aq6sbeR8Pldp+JMrK71N78acH34rGK5PF4lVnw74ilTBcGKNJrtE4dX8xW/k8SutPJEXIotmzsFKQxSLRM0uj8TaNh+UvhP624VEvcEAVJZlHyIyfRSaC+EDlGnTguUsOkGH1F8KYfCyUa1Smho0RJzA+fVLKjBsnFP1bjgyZ7x4+trGWPYd1Lw73js1L+58BN2sLxPF55nZYLejjABmAymH1I1+FVawa4zEPVm3xvKCHZ4gaINxv1pgqmmzxfHtwQnLhJoQBYfiJJkFbO0h0kx+ps9kbVtXgKuznf2KXK9tp+1ja+anXt4vixOdC4yFAIJljtbAJXw==

@@ -1,5 +1,5 @@
 AETHER-PAQUETS 1
-version	bêta du 02/01	2027-01-02 03:11
+version	bêta du 02/01	2027-01-02 14:02
 exe	Aether.exe
 note	AETHER PARLE ESPAGNOL : choisis ta langue au menu, ou dans Paramètres › Langue. Les habitants te répondent dans la tienne.
 note	ENTRE JOUEURS, les coups font cinq fois moins mal, et un seul coup ne prend jamais plus de 15 % de ta vie : un combat se joue, il ne se finit plus d'un geste.
@@ -990,7 +990,7 @@ histo	2027-01-02 03:11	AETHER PARLE ESPAGNOL, ALPHA TESTEUR, LE LANCEUR teste to
 histo	2027-01-02 03:11	AETHER PARLE ESPAGNOL, ALPHA TESTEUR, LE LANCEUR teste ton PC	LE PALAIS NOIR te laisse devant sa porte quand tu en sors, plus dans ses murs.
 histo	2027-01-02 03:11	AETHER PARLE ESPAGNOL, ALPHA TESTEUR, LE LANCEUR teste ton PC	L'ÉTAL DE LA FÊTE est au marché de la Cité, à la même place pour tout le monde. Au feu de cuisine, il n'y a plus deux tableaux l'un dans l'autre.
 histo	2027-01-02 03:11	AETHER PARLE ESPAGNOL, ALPHA TESTEUR, LE LANCEUR teste ton PC	LES HÉRITAGES restent à l'héritier : ce que laisse un conjoint mort s'utilise, se vend ou se jette, mais ne se redonne pas.
-lanceur	18	ee3b3b5bdab2e1228e8494b434daa5748f75ec1fca506f6d455aa290b42f4605	21780992	AetherLanceur.exe
+lanceur	19	3b14d48f408c6cfa60d951b8aaa715c3aa732b9b0d45daccd4814a677aba95bf	21786624	AetherLanceur.exe
 paquet	p000.bin	99363872
 paquet	p001.bin	96699248
 paquet	p002.bin	98364256
