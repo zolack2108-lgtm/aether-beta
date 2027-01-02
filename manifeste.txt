@@ -1,5 +1,5 @@
 AETHER-PAQUETS 1
-version	bêta du 02/01	2027-01-02 14:02
+version	bêta du 02/01	2027-01-02 14:02 redémarrage
 exe	Aether.exe
 note	AETHER PARLE ESPAGNOL : choisis ta langue au menu, ou dans Paramètres › Langue. Les habitants te répondent dans la tienne.
 note	ENTRE JOUEURS, les coups font cinq fois moins mal, et un seul coup ne prend jamais plus de 15 % de ta vie : un combat se joue, il ne se finit plus d'un geste.
