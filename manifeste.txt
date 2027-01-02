@@ -990,7 +990,7 @@ histo	2027-01-02 03:11	AETHER PARLE ESPAGNOL, ALPHA TESTEUR, LE LANCEUR teste to
 histo	2027-01-02 03:11	AETHER PARLE ESPAGNOL, ALPHA TESTEUR, LE LANCEUR teste ton PC	LE PALAIS NOIR te laisse devant sa porte quand tu en sors, plus dans ses murs.
 histo	2027-01-02 03:11	AETHER PARLE ESPAGNOL, ALPHA TESTEUR, LE LANCEUR teste ton PC	L'ÉTAL DE LA FÊTE est au marché de la Cité, à la même place pour tout le monde. Au feu de cuisine, il n'y a plus deux tableaux l'un dans l'autre.
 histo	2027-01-02 03:11	AETHER PARLE ESPAGNOL, ALPHA TESTEUR, LE LANCEUR teste ton PC	LES HÉRITAGES restent à l'héritier : ce que laisse un conjoint mort s'utilise, se vend ou se jette, mais ne se redonne pas.
-lanceur	19	3b14d48f408c6cfa60d951b8aaa715c3aa732b9b0d45daccd4814a677aba95bf	21786624	AetherLanceur.exe
+lanceur	20	54d173cea703dc3cb614983bb2e4f8e7c1662b5479338fee4e1d1c41651e12ae	21791232	AetherLanceur.exe
 paquet	p000.bin	99363872
 paquet	p001.bin	96699248
 paquet	p002.bin	98364256
